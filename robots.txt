@@ -1,11 +1,7 @@
 # robots.txt – Shri Balaji Associates
-# https://shribalajiassociates.in
+# https://shri-balaji-associates.vercel.app
 
 User-agent: *
 Allow: /
 
-# Sitemap location
-Sitemap: https://shribalajiassociates.in/sitemap.xml
-
-# Crawl delay (optional, be gentle with crawlers)
-Crawl-delay: 10
+Sitemap: https://shri-balaji-associates.vercel.app/sitemap.xml
