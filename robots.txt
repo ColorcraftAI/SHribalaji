@@ -1,0 +1,11 @@
+# robots.txt – Shri Balaji Associates
+# https://shribalajiassociates.in
+
+User-agent: *
+Allow: /
+
+# Sitemap location
+Sitemap: https://shribalajiassociates.in/sitemap.xml
+
+# Crawl delay (optional, be gentle with crawlers)
+Crawl-delay: 10
